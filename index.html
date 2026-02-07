@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Grocery List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h1>🛒 Smart Grocery List</h1>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+        <p>Manage your daily grocery items easily</p>
+
+        <!-- Simple Link (for HTML task completion) -->
+        <p>
+            Learn healthy shopping tips:
+            <a href="https://www.healthline.com/nutrition/healthy-shopping-tips" target="_blank">
+                Click here
+            </a>
+        </p>
+
+        <!-- INPUT SECTION -->
+        <section class="input-section">
+            <input 
+                type="text" 
+                id="itemInput" 
+                placeholder="Enter grocery item"
+                onkeyup="showSuggestions()"
+            >
+            <button onclick="addItem()">Add Item</button>
+            <ul id="suggestions"></ul>
+        </section>
+
+        <!-- LIST SECTION -->
+        <section class="list-section">
+            <h2>Your Grocery Items</h2>
+            <ul id="groceryList"></ul>
+        </section>
+
+        <!-- ALERT BUTTON -->
+        <section class="alert-section">
+            <button onclick="showReminder()">Show Reminder</button>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #f4f8fb;
+}
+
+/* HERO SECTION */
+.hero {
+    background: url('grocery.png.jpeg') center/cover no-repeat;
+    height: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.hero h1 {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    background-color: #8f7afc;
+    padding: 20px;
+    min-height: 100vh;
+    color: white;
+}
+
+/* INPUT SECTION */
+.input-section {
+    margin: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+}
+
+/* BUTTONS */
+button {
+    padding: 10px 15px;
+    margin-left: 5px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* LIST */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background: white;
+    margin: 8px auto;
+    padding: 10px;
+    width: 220px;
+    border-radius: 5px;
+    color: black;
+}
+
+/* SUGGESTIONS */
+#suggestions li {
+    background: #e0e0e0;
+    cursor: pointer;
+}
+
+#suggestions li:hover {
+    background: #c8e6c9;
+}
+
+/* LINKS */
+a {
+    color: #ffeb3b;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
